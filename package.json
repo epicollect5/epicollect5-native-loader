@@ -1,6 +1,6 @@
 {
   "name": "@epicollect5/capacitor-native-loader",
-  "version": "8.1.14-ec5.1",
+  "version": "8.1.14-ec5.2",
   "description": "Capacitor plugin for native animated loaders, fullscreen overlays, Lottie assets, and WebView resizing.",
   "main": "dist/plugin.cjs.js",
   "module": "dist/esm/index.js",
